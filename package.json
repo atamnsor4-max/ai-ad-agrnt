@@ -1,0 +1,28 @@
+{
+  "name": "ai-advertising-agent",
+  "version": "1.0.0",
+  "description": "AI Advertising Agent using Node.js, Express, Gemini AI and Brevo email service",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "ai",
+    "gemini",
+    "brevo"
+  ],
+  "author": "Ata Mansor",
+  "license": "ISC",
+  "dependencies": {
+    "@getbrevo/brevo": "latest",
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "sib-api-v3-sdk": "^8.5.0"
+  }
+}
